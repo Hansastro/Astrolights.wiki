@@ -6,6 +6,8 @@ The following topics are in the scope:
 - Enhancement from film (took with easy astronomical "webcams"). That covers planetary and surface images.
 - Spectroscopy (how to extract the data from a spectrum)
 
+The public for this reflexion is the world of amateur astronomers. 
+
 # Material
 The material used is:
 - Canon DSLR 1200D
