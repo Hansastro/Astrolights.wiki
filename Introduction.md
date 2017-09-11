@@ -11,7 +11,7 @@ The material used is:
 - Canon DSLR 1200D
 - DMK 31 Astro camera
 - A Skywatcher AZ EQ6-GT
-- Skywatcher 80ED Refraktor
+- Skywatcher 80ED Refrakcor
 - A Canon 100-400 5.6 Telelens for the guiding
 - Kstars/EKOS on Linux
 - A Raspberry pi to host the software next the telescope
