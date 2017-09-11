@@ -1,2 +1,2 @@
 Here some notes and links...
-- [[Useful links|Useful links]]
+- [[Useful links]]
