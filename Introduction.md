@@ -21,3 +21,4 @@ The material used is:
 For the software:
 - Python
 - OpenCV
+- dcraw
