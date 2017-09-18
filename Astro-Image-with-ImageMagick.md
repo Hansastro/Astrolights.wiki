@@ -8,10 +8,24 @@ To divide two images:
 To align a collection of files:
 
 - Export all files in TIFF without processing.
+
 - Generate the Master_Bias:
-  convert *.tif -evaluate-sequence median Bias.tif
+  convert IMG*.tif -evaluate-sequence median Bias.tif
+
 - Subtract the Master Bias from the Darks. --> Corrected Darks
-- Substract the Master Bias from the Flats. --> Corrected Flats
+  for i in IMG*.tif; do echo $i; convert ../Astro/Bias.tif $i -evaluate-sequence subtract M`basename $i`;done
+
+- Make the median of the Corrected Dark --> MasterDark
+  convert M*.tif -evaluate-sequence median MasterDark.tif
+
+- Subtract the Master Bias from the Flats. --> Corrected Flats
+  for i in IMG*.tif; do echo $i; convert ../Astro/Bias.tif $i -evaluate-sequence subtract M`basename $i`;done
+
+- Make the median of the Corrected Flats --> MasterFlat
+  convert M*.tif -evaluate-sequence median MasterFlat.tif
+
 - Substract the Master Bias from the Ligths. --> Corrected Ligths
-- Make the Median of the Corrected Darks and Flats --> Master Dark and Master Flat
+  for i in IMG*.tif; do echo $i; convert ../Astro/Bias.tif $i -evaluate-sequence subtract M`basename $i`;done
+
+
 - (Lights - MasterDark)/(MasterFlat)
