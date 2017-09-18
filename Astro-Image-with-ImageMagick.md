@@ -29,3 +29,10 @@ To align a collection of files:
 
 
 - (Lights - MasterDark)/(MasterFlat)
+
+- Align the Light Images:
+  align_image_stack -v --gpu -a aligned_ Light_*
+
+- Calculate the median of the aligned light images:
+   convert aligned_*.tif -evaluate-sequence median Ligth.tif
+
