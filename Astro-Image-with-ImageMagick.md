@@ -24,7 +24,7 @@ To align a collection of files:
 - Make the median of the Corrected Flats --> MasterFlat
   convert M*.tif -evaluate-sequence median MasterFlat.tif
 
-- Substract the Master Bias from the Ligths. --> Corrected Ligths
+- Subtract the Master Bias from the Lights. --> Corrected Ligths
   for i in IMG*.tif; do echo $i; convert ../Astro/Bias.tif $i -evaluate-sequence subtract M`basename $i`;done
 
 
