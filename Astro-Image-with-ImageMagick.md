@@ -1,3 +1,10 @@
+**-------------------------------**
+
+**!!! PAGE UNDER CONSTRUCTION !!!**
+
+**-------------------------------**
+
+
 To make a median of a collection of files (e.g. Black, Offset, Flats):
 convert *.tif -evaluate-sequence median Flat.tif
 
