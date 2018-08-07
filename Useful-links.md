@@ -1,6 +1,9 @@
 # Tools
 - [Python 3](https://docs.python.org/3/)
 - [Astropy](http://docs.astropy.org/en/stable/)
+- [Numpy](https://docs.scipy.org/doc/)
+- [Pandas](http://pandas.pydata.org/)
+- [piexif](http://piexif.readthedocs.io/en/latest/index.html)
 
 # Documentation
 - [OpenCV](http://docs.opencv.org/3.3.0/)
