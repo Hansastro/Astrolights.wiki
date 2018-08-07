@@ -10,7 +10,9 @@ The public for this reflexion is the world of amateur astronomers.
 
 # Material
 The material used is:
-- Canon DSLR 1200D
+- Canon DSLR 1200D (Defiltered)
+- Ioptron SkyTracker
+- Different DSLR Lenses
 - DMK 31 Astro camera
 - A Skywatcher AZ EQ6-GT
 - Skywatcher 80ED Refrakcor
@@ -20,5 +22,7 @@ The material used is:
 
 For the software:
 - Python
+- numpy
 - OpenCV
 - dcraw
+- Hugin
