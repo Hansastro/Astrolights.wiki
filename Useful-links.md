@@ -12,6 +12,8 @@
 # File formats
 - [FITS](https://fits.gsfc.nasa.gov/)
 - [Canon CR2 Raw files](http://lclevy.free.fr/cr2/)
+- [rawspeed](https://github.com/darktable-org/rawspeed)
+- [libraw](https://github.com/LibRaw/LibRaw)
 
 # Other links
 - [Color calibration of an RGB camera mounted in front
