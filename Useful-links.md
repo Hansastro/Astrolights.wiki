@@ -7,6 +7,7 @@
 
 # Documentation
 - [OpenCV](http://docs.opencv.org/3.3.0/)
+- [White Balance](https://courses.cs.washington.edu/courses/cse467/08au/labs/l5/lab5.html)
 
 # File formats
 - [FITS](https://fits.gsfc.nasa.gov/)
