@@ -19,3 +19,6 @@
 - [Color calibration of an RGB camera mounted in front
 of a microscope with strong color distortion](https://hal-iogs.archives-ouvertes.fr/hal-00845866/document)(PDF)
 - [FFT registration](http://www.lira.dist.unige.it/teaching/SINA_10/slides-current/fourier-mellin-paper.pdf)(PDF)
+
+# Development
+- Python - (Create a clean dev environment) [http://tjelvarolsson.com/blog/begginers-guide-creating-clean-python-development-environments/]
